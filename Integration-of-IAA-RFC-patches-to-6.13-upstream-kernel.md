@@ -1,5 +1,5 @@
 # Introduction
-This page list the kernel patches required to enable IAA batching on the top of Linux kernel version 6.12.0-rc6.
+This page list the kernel patches required to enable IAA batching on the top of Linux kernel version 6.13-rc1
 
 # List of Kernel patches to enable IAA batching
 
